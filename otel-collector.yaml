@@ -1,20 +1,23 @@
-apiVersion: opentelemetry.io/v1alpha1
+
+apiVersion: opentelemetry.io/v1beta1
 kind: OpenTelemetryCollector
 metadata:
   name: teastore-collector
   namespace: default
 spec:
   mode: deployment
-  config: |
+  config:
     receivers:
       otlp:
         protocols:
           grpc:
+            endpoint: 0.0.0.0:4317
           http:
+            endpoint: 0.0.0.0:4318
 
     exporters:
       otlp/jaeger:
-        endpoint: "jaeger.default.svc.cluster.local:4317"
+        endpoint: jaeger.default.svc.cluster.local:4317
         tls:
           insecure: true
 

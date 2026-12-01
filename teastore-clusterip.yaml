@@ -64,7 +64,7 @@ spec:
             - containerPort: 8080
           env:
             - name: OTEL_EXPORTER_OTLP_ENDPOINT
-              value: "http://teastore-collector-collector.default.svc.cluster.local:4317"
+              value: "http://teastore-collector-collector.default.svc.cluster.local:4318"
             - name: OTEL_SERVICE_NAME
               value: "teastore-registry"            
 ---
@@ -117,7 +117,7 @@ spec:
             - name: DB_PORT
               value: "3306"
             - name: OTEL_EXPORTER_OTLP_ENDPOINT
-              value: "http://teastore-collector-collector.default.svc.cluster.local:4317"
+              value: "http://teastore-collector-collector.default.svc.cluster.local:4318"
             - name: OTEL_SERVICE_NAME
               value: "teastore-persistence"                
 ---
@@ -166,7 +166,7 @@ spec:
             - name: REGISTRY_HOST
               value: "teastore-registry"
             - name: OTEL_EXPORTER_OTLP_ENDPOINT
-              value: "http://teastore-collector-collector.default.svc.cluster.local:4317"
+              value: "http://teastore-collector-collector.default.svc.cluster.local:4318"
             - name: OTEL_SERVICE_NAME
               value: "teastore-auth"                   
 ---
@@ -215,7 +215,7 @@ spec:
             - name: REGISTRY_HOST
               value: "teastore-registry"
             - name: OTEL_EXPORTER_OTLP_ENDPOINT
-              value: "http://teastore-collector-collector.default.svc.cluster.local:4317"
+              value: "http://teastore-collector-collector.default.svc.cluster.local:4318"
             - name: OTEL_SERVICE_NAME
               value: "teastore-image"                
 ---
@@ -264,7 +264,7 @@ spec:
             - name: REGISTRY_HOST
               value: "teastore-registry"
             - name: OTEL_EXPORTER_OTLP_ENDPOINT
-              value: "http://teastore-collector-collector.default.svc.cluster.local:4317"
+              value: "http://teastore-collector-collector.default.svc.cluster.local:4318"
             - name: OTEL_SERVICE_NAME
               value: "teastore-recommender"              
 
@@ -314,7 +314,7 @@ spec:
             - name: REGISTRY_HOST
               value: "teastore-registry"
             - name: OTEL_EXPORTER_OTLP_ENDPOINT
-              value: "http://teastore-collector-collector.default.svc.cluster.local:4317"
+              value: "http://teastore-collector-collector.default.svc.cluster.local:4318"
             - name: OTEL_SERVICE_NAME
               value: "teastore-webui"              
 ---
